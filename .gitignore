@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Model weights & local caches
+weights/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Benchmark outputs & OS files
+results/*.json
+results/*.png
+.DS_Store
